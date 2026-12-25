@@ -12,7 +12,7 @@ Si ja jugues amb una versió de prova anterior, instal·la-la a sobre sense desi
 
 ## Actualitzacions
 
-El joc busca versions noves en obrir-se. També pots anar a **Opcions → Actualitzacions → Cerca ara**. Quan n’hi hagi una, toca **Actualitza ara** i confirma la instal·lació a Android.
+El joc busca versions noves en obrir-se. També pots anar a **Opcions → Actualitzacions → Cerca ara**. Quan n’hi hagi una, toca **Actualitza ara** i confirma la instal·lació a Android. La primera vegada, Android demana que permetis instal·lar aplicacions des del joc: accepta-ho a Configuració i torna a tocar **Actualitza ara**.
 
 El joc consulta versio.json i verifica la mida, l’empremta SHA-256, el paquet i la signatura de l’APK. No cal un compte de GitHub.
 
